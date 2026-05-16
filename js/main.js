@@ -32,6 +32,13 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   ];
 
+  // --- PRELOAD IMAGES ---
+  // Preloading images prevents the "stuck image" bug on slow networks (mobile)
+  members.forEach(m => {
+    if (m.imgBg) new Image().src = m.imgBg;
+    if (m.imgPop) new Image().src = m.imgPop;
+  });
+
   // --- NAVBAR SCROLL EFFECT ---
   const navbar = document.getElementById('navbar');
   window.addEventListener('scroll', () => {
