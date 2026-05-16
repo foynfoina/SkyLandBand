@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sora: 'Sora', sans-serif;
+  --font-hanken: 'Hanken Grotesk', sans-serif;
+
+  --color-primary: #006591;
+  --color-primary-light: #0ea5e9;
+  --color-secondary: #b4136d;
+  --color-secondary-light: #fd56a7;
+  --color-bg: #f7f9fb;
+  --color-surface: #ffffff;
+  --color-text-main: #191c1e;
+  --color-text-muted: #3e4850;
+  --color-outline: #bec8d2;
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary-light;
+  }
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-md border border-primary-light/15 shadow-[0_20px_40px_rgba(14,165,233,0.1)];
+  }
+  .nav-scrolled {
+    @apply bg-[#001432]/95 backdrop-blur-xl shadow-[0_4px_20px_rgba(0,0,0,0.2)];
+  }
+  .nav-link.active {
+    @apply text-primary;
+  }
+  .nav-link.active span {
+    @apply w-full;
+  }
+  .thumb-btn.active {
+    @apply border-primary shadow-[0_0_0_3px_rgba(14,165,233,0.2)];
+  }
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply font-hanken bg-bg text-text-main text-base overflow-x-hidden; }
+}
+
+@keyframes scrollBounce {
+  0%, 100% { transform: translateY(0); opacity: 1; }
+  50% { transform: translateY(12px); opacity: 0.3; }
+}
+.animate-scroll { animation: scrollBounce 1.8s ease-in-out infinite; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes memberFade {
+  from { opacity: 0; transform: translateX(16px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+.member-fade { animation: memberFade 0.4s ease both; }
+
+@keyframes marquee-ltr {
+  from { transform: translateX(-50%); }
+  to   { transform: translateX(0); }
+}
+.animate-marquee-ltr {
+  animation: marquee-ltr 45s linear infinite;
+}
+
+@keyframes marquee-rtl {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+.animate-marquee-rtl {
+  animation: marquee-rtl 55s linear infinite;
+}

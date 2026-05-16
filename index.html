@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skyland Band — Menghidupkan Suasana dengan Irama Pop Terbaik</title>
+  <meta name="description" content="Skyland adalah band pop asal SMKN 9 Semarang yang berdiri sejak 2023. Temukan musik, jadwal penampilan, dan profil member kami." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  
+  <link href="css/output.css" rel="stylesheet" />
+</head>
+<body class="antialiased">
+  <!-- ===== NAVBAR ===== -->
+  <nav class="fixed top-0 inset-x-0 z-50 px-6 md:px-12 transition-all duration-300" id="navbar">
+    <div class="max-w-7xl mx-auto h-16 md:h-20 flex items-center gap-6 lg:gap-10">
+      <a href="#home" class="shrink-0 flex items-center gap-3">
+        <img src="image/SKYLANDLOGO.png" alt="Skyland Logo" class="h-10 md:h-12 w-auto object-contain brightness-0 invert" />
+        <span class="font-sora font-extrabold text-xl md:text-2xl text-white tracking-tight">SKYLAND</span>
+      </a>
+      
+      <button class="flex flex-col gap-1.5 p-1 ml-auto lg:hidden" id="navToggle" aria-label="Toggle menu">
+        <span class="block w-6 h-0.5 bg-white rounded-full transition-transform"></span>
+        <span class="block w-6 h-0.5 bg-white rounded-full transition-opacity"></span>
+        <span class="block w-6 h-0.5 bg-white rounded-full transition-transform"></span>
+      </button>
+
+      <ul class="absolute top-full right-0 w-64 bg-[#001432]/95 backdrop-blur-xl shadow-2xl border-l border-b border-white/10 rounded-bl-2xl py-8 px-8 flex-col items-start gap-6 hidden lg:static lg:w-auto lg:bg-transparent lg:backdrop-blur-none lg:shadow-none lg:border-none lg:rounded-none lg:py-0 lg:px-0 lg:flex lg:flex-row lg:items-center lg:gap-8 lg:ml-auto" id="navLinks">
+        <li><a href="#home" class="font-medium text-[15px] text-white/80 hover:text-white transition-colors relative group nav-link drop-shadow-md">Home<span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-primary to-secondary-light transition-all duration-300 group-hover:w-full"></span></a></li>
+        <li><a href="#profile" class="font-medium text-[15px] text-white/80 hover:text-white transition-colors relative group nav-link drop-shadow-md">Profile<span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-primary to-secondary-light transition-all duration-300 group-hover:w-full"></span></a></li>
+        <li><a href="#gallery" class="font-medium text-[15px] text-white/80 hover:text-white transition-colors relative group nav-link drop-shadow-md">Gallery<span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-primary to-secondary-light transition-all duration-300 group-hover:w-full"></span></a></li>
+        <li><a href="#music" class="font-medium text-[15px] text-white/80 hover:text-white transition-colors relative group nav-link drop-shadow-md">Music<span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-primary to-secondary-light transition-all duration-300 group-hover:w-full"></span></a></li>
+        <li><a href="#contact" class="font-medium text-[15px] text-white/80 hover:text-white transition-colors relative group nav-link drop-shadow-md">Contact<span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-primary to-secondary-light transition-all duration-300 group-hover:w-full"></span></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="relative min-h-screen flex items-end pb-24 overflow-hidden" id="home">
+    <div class="absolute inset-0 z-0">
+      <img src="image/HeroSection.jpg" alt="Skyland Band Concert" class="w-full h-full object-cover object-top" />
+      <div class="absolute inset-0 bg-gradient-to-b from-[#001432]/70 via-[#001e3c]/40 to-[#001432]/80"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-6 md:px-12 w-full animate-[fadeUp_0.9s_ease_both] text-left">
+      <p class="text-[12px] font-semibold tracking-[0.12em] text-white/70 uppercase mb-4">SMKN 9 SEMARANG · EST. 2023</p>
+      <h1 class="font-sora text-[clamp(56px,9vw,120px)] font-extrabold leading-none tracking-tight bg-clip-text text-transparent bg-gradient-to-br from-primary-light to-secondary-light mb-5">SKYLAND<br>BAND</h1>
+      <p class="text-lg leading-relaxed text-white/85 max-w-[520px] mb-10">Bersama menjadikan musik sebagai tali yang menghubungkan musisi<br>Menjadi bagian dari SMKN 9 Semarang sejak 2023</p>
+      <div class="flex flex-wrap justify-start gap-4">
+        <a href="#profile" class="px-8 py-3.5 border-2 border-white/60 text-white text-[13px] font-semibold tracking-wider uppercase rounded-full hover:bg-white/15 hover:border-white hover:-translate-y-0.5 transition-all duration-300">LIHAT LEBIH BANYAK</a>
+      </div>
+    </div>
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10">
+      <div class="w-1.5 h-1.5 bg-white rounded-full animate-scroll"></div>
+    </div>
+  </section>
+
+  <!-- ===== MEMBER GALLERY ===== -->
+  <section class="py-24 bg-bg" id="profile">
+    <div class="max-w-7xl mx-auto px-6 md:px-12">
+      <div class="text-center mb-8">
+        <h2 class="font-sora text-[clamp(28px,4vw,40px)] font-bold text-text-main tracking-tight">Galeri Member</h2>
+      </div>
+
+      <div class="flex flex-col-reverse md:flex-row items-stretch gap-3 md:gap-6 max-w-[860px] mx-auto">
+        <!-- Member Card -->
+        <div class="flex-1 flex flex-col md:flex-row items-center gap-8 md:gap-12 p-6 md:p-12 glass-card transition-transform hover:-translate-y-1 min-h-[340px]" id="memberCard">
+          <div class="relative w-64 md:w-72 h-80 md:h-[380px] shrink-0 group mt-6 md:mt-0 mx-auto md:mx-0">
+            <!-- Box (Background) -->
+            <div class="absolute inset-x-0 bottom-0 top-8 md:top-10 rounded-2xl overflow-hidden shadow-[0_12px_32px_rgba(0,101,145,0.22)] border border-white/20">
+              <img src="image/member1bg.png" alt="Member Background" id="memberPhotoBg" class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[115%] max-w-none h-auto transition-transform duration-500 group-hover:scale-105 origin-bottom" />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#001e3c]/70 to-transparent mix-blend-overlay"></div>
+            </div>
+            <!-- Pop-out Character -->
+            <img src="image/member1nobg.png" alt="Member" id="memberPhotoPop" class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[115%] max-w-none h-auto transition-transform duration-500 group-hover:scale-105 origin-bottom drop-shadow-[0_-5px_20px_rgba(0,0,0,0.3)] z-10" />
+          </div>
+          <div class="flex-1 text-center md:text-left">
+            <span class="text-[11px] font-semibold tracking-[0.12em] uppercase text-secondary block mb-2" id="memberRole">BASSIST</span>
+            <h3 class="font-sora text-4xl font-bold text-text-main tracking-tight mb-3" id="memberName">Yunita</h3>
+            <p class="italic text-text-muted text-[15px] leading-relaxed mb-5" id="memberQuote">"Dentuman bass adalah detak jantung musik kami."</p>
+            <div class="inline-flex">
+              <a href="#" class="inline-block px-4 py-1.5 bg-[rgba(253,86,167,0.1)] text-secondary text-xs font-semibold rounded-full border border-[rgba(253,86,167,0.2)] hover:bg-[rgba(253,86,167,0.2)] transition-colors">Instagram</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Member Thumbnails -->
+        <div class="flex flex-row md:flex-col gap-3 justify-center overflow-x-auto pb-2 md:pb-0">
+          <button class="thumb-btn w-14 h-14 rounded-full overflow-hidden border-[2.5px] border-primary shadow-[0_0_0_3px_rgba(14,165,233,0.2)] transition-all shrink-0 active" data-index="0" aria-label="Yunita">
+            <img src="image/member1bg.png" alt="Yunita" class="w-full h-full object-cover object-top" />
+          </button>
+          <button class="thumb-btn w-14 h-14 rounded-full overflow-hidden border-[2.5px] border-transparent hover:scale-105 hover:border-primary-light transition-all shrink-0" data-index="1" aria-label="April">
+            <img src="image/member2bg.png" alt="April" class="w-full h-full object-cover object-top" />
+          </button>
+          <button class="thumb-btn w-14 h-14 rounded-full overflow-hidden border-[2.5px] border-transparent hover:scale-105 hover:border-primary-light transition-all shrink-0" data-index="2" aria-label="Yoshe">
+            <img src="image/member3bg.png" alt="Yoshe" class="w-full h-full object-cover object-top" />
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PHOTO GALLERY ===== -->
+  <section class="py-24 bg-white overflow-hidden" id="gallery">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 mb-14">
+      <div class="text-center">
+        <h2 class="font-sora text-[clamp(28px,4vw,40px)] font-bold text-text-main mb-4 tracking-tight">Momen Spesial Bersama Skylanders</h2>
+        <p class="text-[17px] text-text-muted max-w-[560px] mx-auto leading-relaxed">Setiap pertunjukan adalah kenangan yang tak terlupakan bersama para Skylanders.</p>
+      </div>
+    </div>
+    
+    <div class="w-full flex flex-col gap-4 md:gap-6 marquee-container">
+      <!-- Row 1 -->
+      <div class="flex w-max animate-marquee-ltr">
+        <div class="flex w-max">
+          <!-- Set 1 -->
+          <div class="w-[280px] md:w-[380px] h-[200px] md:h-[280px] mr-4 md:mr-6 relative overflow-hidden rounded-3xl cursor-pointer group shrink-0">
+            <img src="image/kumpulan.JPG" alt="Skyland Moments" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#001e3c]/90 via-[#001e3c]/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-[14px] font-semibold tracking-wider uppercase">Live Performance</span>
+            </div>
+          </div>
+          <div class="w-[280px] md:w-[380px] h-[200px] md:h-[280px] mr-4 md:mr-6 relative overflow-hidden rounded-3xl cursor-pointer group shrink-0">
+            <img src="image/kumpulan1.jpg" alt="Skyland Crowd" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#001e3c]/90 via-[#001e3c]/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-[14px] font-semibold tracking-wider uppercase">Skylanders Night</span>
+            </div>
+          </div>
+          <div class="w-[280px] md:w-[380px] h-[200px] md:h-[280px] mr-4 md:mr-6 relative overflow-hidden rounded-3xl cursor-pointer group shrink-0">
+            <img src="image/kumpulan2.jpg" alt="Band Action" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#001e3c]/90 via-[#001e3c]/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-[14px] font-semibold tracking-wider uppercase">Band Action</span>
+            </div>
+          </div>
+          <div class="w-[400px] md:w-[560px] h-[200px] md:h-[280px] mr-4 md:mr-6 relative overflow-hidden rounded-3xl cursor-pointer group shrink-0">
+            <img src="image/HeroSection.jpg" alt="Band on stage" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#001e3c]/90 via-[#001e3c]/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-[14px] font-semibold tracking-wider uppercase">Main Stage</span>
+            </div>
+          </div>
+          <div class="w-[280px] md:w-[380px] h-[200px] md:h-[280px] mr-4 md:mr-6 relative overflow-hidden rounded-3xl cursor-pointer group shrink-0">
+            <img src="image/performance1.JPG" alt="Music" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#001e3c]/90 via-[#001e3c]/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-[14px] font-semibold tracking-wider uppercase">Vibes</span>
+            </div>
+          </div>
+          <!-- Duplicate Set 1 -->
+          <div class="w-[280px] md:w-[380px] h-[200px] md:h-[280px] mr-4 md:mr-6 relative overflow-hidden rounded-3xl cursor-pointer group shrink-0">
+            <img src="image/kumpulan.JPG" alt="Skyland Moments" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#001e3c]/90 via-[#001e3c]/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-[14px] font-semibold tracking-wider uppercase">Live Performance</span>
+            </div>
+          </div>
+          <div class="w-[280px] md:w-[380px] h-[200px] md:h-[280px] mr-4 md:mr-6 relative overflow-hidden rounded-3xl cursor-pointer group shrink-0">
+            <img src="image/kumpulan1.jpg" alt="Skyland Crowd" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#001e3c]/90 via-[#001e3c]/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-[14px] font-semibold tracking-wider uppercase">Skylanders Night</span>
+            </div>
+          </div>
+          <div class="w-[280px] md:w-[380px] h-[200px] md:h-[280px] mr-4 md:mr-6 relative overflow-hidden rounded-3xl cursor-pointer group shrink-0">
+            <img src="image/kumpulan2.jpg" alt="Band Action" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#001e3c]/90 via-[#001e3c]/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-[14px] font-semibold tracking-wider uppercase">Band Action</span>
+            </div>
+          </div>
+          <div class="w-[400px] md:w-[560px] h-[200px] md:h-[280px] mr-4 md:mr-6 relative overflow-hidden rounded-3xl cursor-pointer group shrink-0">
+            <img src="image/HeroSection.jpg" alt="Band on stage" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#001e3c]/90 via-[#001e3c]/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-[14px] font-semibold tracking-wider uppercase">Main Stage</span>
+            </div>
+          </div>
+          <div class="w-[280px] md:w-[380px] h-[200px] md:h-[280px] mr-4 md:mr-6 relative overflow-hidden rounded-3xl cursor-pointer group shrink-0">
+            <img src="image/performance1.JPG" alt="Music" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#001e3c]/90 via-[#001e3c]/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-[14px] font-semibold tracking-wider uppercase">Vibes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Row 2 -->
+      <div class="flex w-max animate-marquee-rtl">
+        <div class="flex w-max">
+          <!-- Set 2 -->
+          <div class="w-[400px] md:w-[560px] h-[200px] md:h-[280px] mr-4 md:mr-6 relative overflow-hidden rounded-3xl cursor-pointer group shrink-0">
+            <img src="image/kumpulan3.jpg" alt="Skyland Moments" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#001e3c]/90 via-[#001e3c]/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-[14px] font-semibold tracking-wider uppercase">Live Performance</span>
+            </div>
+          </div>
+          <div class="w-[280px] md:w-[380px] h-[200px] md:h-[280px] mr-4 md:mr-6 relative overflow-hidden rounded-3xl cursor-pointer group shrink-0">
+            <img src="image/kumpulan4.JPG" alt="Skyland Crowd" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#001e3c]/90 via-[#001e3c]/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-[14px] font-semibold tracking-wider uppercase">Skylanders Night</span>
+            </div>
+          </div>
+          <div class="w-[280px] md:w-[380px] h-[200px] md:h-[280px] mr-4 md:mr-6 relative overflow-hidden rounded-3xl cursor-pointer group shrink-0">
+            <img src="image/kumpulan5.JPG" alt="Band Action" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#001e3c]/90 via-[#001e3c]/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-[14px] font-semibold tracking-wider uppercase">Band Action</span>
+            </div>
+          </div>
+          <div class="w-[280px] md:w-[380px] h-[200px] md:h-[280px] mr-4 md:mr-6 relative overflow-hidden rounded-3xl cursor-pointer group shrink-0">
+            <img src="image/member1bg.png" alt="Raka" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#001e3c]/90 via-[#001e3c]/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-[14px] font-semibold tracking-wider uppercase">Vocalist</span>
+            </div>
+          </div>
+          <div class="w-[280px] md:w-[380px] h-[200px] md:h-[280px] mr-4 md:mr-6 relative overflow-hidden rounded-3xl cursor-pointer group shrink-0">
+            <img src="image/member2bg.png" alt="Dani" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#001e3c]/90 via-[#001e3c]/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-[14px] font-semibold tracking-wider uppercase">Guitar</span>
+            </div>
+          </div>
+          <!-- Duplicate Set 2 -->
+          <div class="w-[400px] md:w-[560px] h-[200px] md:h-[280px] mr-4 md:mr-6 relative overflow-hidden rounded-3xl cursor-pointer group shrink-0">
+            <img src="image/kumpulan3.jpg" alt="Skyland Moments" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#001e3c]/90 via-[#001e3c]/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-[14px] font-semibold tracking-wider uppercase">Live Performance</span>
+            </div>
+          </div>
+          <div class="w-[280px] md:w-[380px] h-[200px] md:h-[280px] mr-4 md:mr-6 relative overflow-hidden rounded-3xl cursor-pointer group shrink-0">
+            <img src="image/kumpulan4.JPG" alt="Skyland Crowd" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#001e3c]/90 via-[#001e3c]/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-[14px] font-semibold tracking-wider uppercase">Skylanders Night</span>
+            </div>
+          </div>
+          <div class="w-[280px] md:w-[380px] h-[200px] md:h-[280px] mr-4 md:mr-6 relative overflow-hidden rounded-3xl cursor-pointer group shrink-0">
+            <img src="image/kumpulan5.JPG" alt="Band Action" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#001e3c]/90 via-[#001e3c]/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-[14px] font-semibold tracking-wider uppercase">Band Action</span>
+            </div>
+          </div>
+          <div class="w-[280px] md:w-[380px] h-[200px] md:h-[280px] mr-4 md:mr-6 relative overflow-hidden rounded-3xl cursor-pointer group shrink-0">
+            <img src="image/member1bg.png" alt="Raka" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#001e3c]/90 via-[#001e3c]/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-[14px] font-semibold tracking-wider uppercase">Vocalist</span>
+            </div>
+          </div>
+          <div class="w-[280px] md:w-[380px] h-[200px] md:h-[280px] mr-4 md:mr-6 relative overflow-hidden rounded-3xl cursor-pointer group shrink-0">
+            <img src="image/member2bg.png" alt="Dani" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#001e3c]/90 via-[#001e3c]/20 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-[14px] font-semibold tracking-wider uppercase">Guitar</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MUSIC SECTION ===== -->
+  <section class="py-24 bg-bg" id="music">
+    <div class="max-w-7xl mx-auto px-6 md:px-12">
+      <div class="text-center mb-14">
+        <h2 class="font-sora text-[clamp(28px,4vw,40px)] font-bold text-text-main mb-4 tracking-tight">Performance</h2>
+        <p class="text-[17px] text-text-muted max-w-[560px] mx-auto leading-relaxed">Momen-momen tak terlupakan dari panggung ke panggung, menghidupkan suasana bersama kalian.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <!-- Performance 1 -->
+        <div class="flex flex-col h-full glass-card rounded-2xl overflow-hidden hover:-translate-y-1.5 hover:shadow-[0_28px_56px_rgba(14,165,233,0.14)] transition-all duration-300">
+          <div class="h-[240px] md:h-[280px] w-full relative shrink-0">
+            <img src="image/HeroSection.jpg" alt="Skaporia" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="mb-auto">
+              <span class="inline-block px-3 py-1 bg-primary/10 text-primary text-[11px] font-semibold tracking-wider rounded-full mb-2.5">LIVE STAGE</span>
+              <h4 class="font-sora text-xl font-bold text-text-main mb-1.5">Skaporia</h4>
+            </div>
+            <p class="text-sm text-text-muted mt-4">2026</p>
+          </div>
+        </div>
+        <!-- Performance 2 -->
+        <div class="flex flex-col h-full glass-card rounded-2xl overflow-hidden hover:-translate-y-1.5 hover:shadow-[0_28px_56px_rgba(14,165,233,0.14)] transition-all duration-300">
+          <div class="h-[240px] md:h-[280px] w-full relative shrink-0">
+            <img src="image/performance1.JPG" alt="Universitas Islam Sultan Agung" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="mb-auto">
+              <span class="inline-block px-3 py-1 bg-secondary/10 text-secondary text-[11px] font-semibold tracking-wider rounded-full mb-2.5">GIGS</span>
+              <h4 class="font-sora text-xl font-bold text-text-main mb-1.5">Universitas Islam Sultan Agung</h4>
+            </div>
+            <p class="text-sm text-text-muted mt-4">2025</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="py-24 bg-gradient-to-br from-[#006591]/5 to-[#fd56a7]/5" id="contact">
+    <div class="max-w-7xl mx-auto px-6 md:px-12">
+      <div class="flex flex-col items-center text-center max-w-4xl mx-auto p-8 md:p-14 glass-card rounded-3xl">
+        <h2 class="font-sora text-3xl font-bold text-text-main mb-4">Booking & Kolaborasi</h2>
+        <p class="text-text-muted leading-relaxed mb-10 max-w-2xl">Tertarik untuk mengundang Skyland tampil di acara Anda? Kami siap menghidupkan suasana dengan penampilan terbaik. Hubungi kami melalui kontak di bawah ini.</p>
+        <div class="flex flex-col md:flex-row flex-wrap items-center justify-center gap-6 md:gap-12 w-full">
+          <div class="flex items-center gap-3 text-[15px] text-text-main font-medium bg-white/50 px-6 py-3 rounded-full shadow-sm border border-white/60">
+            <svg class="text-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.63A2 2 0 012 .82h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            <span>+62 812-3456-7890</span>
+          </div>
+          <div class="flex items-center gap-3 text-[15px] text-text-main font-medium bg-white/50 px-6 py-3 rounded-full shadow-sm border border-white/60">
+            <svg class="text-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>skylandband@smkn9smg.sch.id</span>
+          </div>
+          <div class="flex items-center gap-3 text-[15px] text-text-main font-medium bg-white/50 px-6 py-3 rounded-full shadow-sm border border-white/60">
+            <svg class="text-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>SMKN 9 Semarang</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="py-12 bg-[#191c1e]">
+    <div class="max-w-7xl mx-auto px-6 md:px-12">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+        <div>
+          <span class="font-sora font-extrabold text-xl bg-clip-text text-transparent bg-gradient-to-r from-primary-light to-secondary-light block mb-1.5">SKYLAND</span>
+          <p class="text-[13px] text-white/40">Menghidupkan Suasana dengan Irama Pop Terbaik.</p>
+        </div>
+        <div class="text-center">
+          <p class="text-[13px] text-white/50 mb-1">© 2023 SKYLAND. All rights reserved.</p>
+          <p class="text-xs text-white/30">Bagian dari SMKN 9 Semarang</p>
+        </div>
+        <div class="flex gap-5">
+          <a href="#" class="flex items-center gap-1.5 text-[13px] font-medium text-white/50 hover:text-primary-light transition-colors" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            Instagram
+          </a>
+          <a href="#" class="flex items-center gap-1.5 text-[13px] font-medium text-white/50 hover:text-primary-light transition-colors" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+            YouTube
+          </a>
+          <a href="#" class="flex items-center gap-1.5 text-[13px] font-medium text-white/50 hover:text-primary-light transition-colors" aria-label="Spotify">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+            Spotify
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" class="fixed bottom-8 right-8 z-[999] animate-[fadeUp_0.5s_1s_ease_both]" aria-label="Chat via WhatsApp">
+    <div class="flex items-center gap-3 px-5 py-3.5 bg-[#25D366] text-white rounded-full shadow-[0_16px_40px_rgba(37,211,102,0.3)] hover:-translate-y-1 hover:scale-105 hover:shadow-[0_20px_50px_rgba(37,211,102,0.5)] transition-all duration-300">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+      </svg>
+      <span class="text-[14px] font-bold tracking-wide">Hubungi Kami</span>
+    </div>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
